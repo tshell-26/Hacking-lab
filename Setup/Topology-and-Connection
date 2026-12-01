@@ -23,5 +23,3 @@ Once the ISOs are installed and the VMs are up and running, select the pfSense V
 - Change the adapter from NAT to Bridged Adapter
 - Enable a 2nd adapter and change it to Internal Network, and call it *Internal LAN*
 After the network for the firewall is configured and installed, go to the settings of each of VMs (Kali, Ubuntu, Metasploitable2, etc.) and change the network adapter to the Internal LAN Network.  
-# Connection Test
-Now that everything is installed, we can test and make sure that everything works together, and the hacking can begin. 
