@@ -1,0 +1,18 @@
+The base topography is set to practice on 2 different clients (1 Windows and 1 Linux) within the homelab. This allows to verify functionality within
+both interfaces, and to take the practices to test within the main environment outside the VMs. 
+Below is the selected topography of the hacking lab setup: 
+
+```mermaid
+flowchart TD
+    I[Internet] --> M[Modem]
+    M --> R[Router]
+    R --> F[pfSense Firewall]
+    F --> S[Switch - VLAN 10]
+    S --> W[Windows 11]
+    S --> P[Parrot OS]
+    W --> V1[VirtualBox]
+    P --> V2[VirtualBox]
+    V1 --> ISOs[Kali, Ubuntu, pfSense, Metasploitable2]
+    V2 --> ISOs
+
+```
