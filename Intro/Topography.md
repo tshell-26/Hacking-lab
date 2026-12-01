@@ -10,8 +10,8 @@ flowchart TD
     F --> S[Switch - VLAN 10]
     S --> W[Windows 11]
     S --> P[Parrot OS]
-    W --> V1[VirtualBox]
-    P --> V2[VirtualBox]
+    W --> V1[VirtualBox Host 1]
+    P --> V2[VirtualBox Host 2]
     V1 --> ISOs[Kali, Ubuntu, pfSense, Metasploitable2]
     V2 --> ISOs
 
