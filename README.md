@@ -10,4 +10,4 @@ A wiki and summary of the topology and techniques used when learning to hack
 ## Contents
 
 1. [Summary](#1-summary)
-2. [Topography](./Intro/Topography.md)
+2. [Topography](./Setup/Topography-and-Connection.md)
