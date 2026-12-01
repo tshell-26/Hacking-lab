@@ -5,6 +5,8 @@ A wiki and summary of the topology and techniques used when learning to hack
 
 > **Opsec note:** All configs here are sanitized. Real external IPs, hostnames, credentials, and anything tied to an identity have been redacted or replaced with placeholders. Values in `<angle brackets>` are examples to replace locally, not literal input.
 
+**Material Note:** All concepts and hacking techniques are described in Daniel G. Graham's book [Ethical Hacking](https://a.co/d/07i43u6H)
+
 ---
 
 ## Contents
@@ -13,3 +15,5 @@ A wiki and summary of the topology and techniques used when learning to hack
 2. [Topography](./Setup/Topography.md)/[Testing Connections](./setup/Connections.md)
 3. Hacking Techniques
    -[ARP Spoofing](./Part-1/Arp-Spoof.md)
+   -
+4. 
