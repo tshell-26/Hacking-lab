@@ -14,7 +14,14 @@ sudo netdiscover
 ```
 A table like the following should appear within 2 interface results
 ```
-
+ Currently scanning: Finished!   |   Screen View: Unique Hosts              
+                                                                            
+ 255 Captured ARP Req/Rep packets, from 2 hosts.   Total size: 15300        
+ _____________________________________________________________________________________
+   IP                     At MAC Address           Count  Len   MAC Vendor / Hostname      
+ -------------------------------------------------------------------------------------
+ <PFSENSE_IP>              <PFSENSE_MAC>           254   15240  PCS Systemtechnik GmbH   
+ <METASPLOITABLE2_IP>      <METASPLOITABLE2_MAC>   1       60   PCS Systemtechnik GmbH 
 ```
 
 4. We will use netcat in order to exploit through Metasploitable2's back door. Do so through the following command:
