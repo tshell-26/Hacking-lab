@@ -1,5 +1,5 @@
 # Connection Test
-Now that everything is installed, we can test and make sure that everything works together, and the hacking can begin. We will do this by taking advantage of a back door on the metasploitable2 server. 
+Now that everything is installed, we can test and make sure that everything works together, and the hacking can begin. We will do this by taking advantage of a back door on the metasploitable2 server.
 
 Performing the Following steps will exploit it:
 1. Start the following vms
@@ -42,4 +42,4 @@ After you connect, it may seem that the interface isn't responsive. Type the **l
 whoami
 reboot
 ```
-Once you've restarted it, Congratulations!!! You've just completed you're 1st hack. There's a lot more hacks to complete, so head on over to [Part 1](/Hacking-Lab/Part-1/Arp-Spoof.md)
+Once you've restarted it, Congratulations!!! You've just completed you're 1st hack. There's a lot more hacks to complete, so head on over to [Part 1](../Part-1/Arp-Spoof.md)
