@@ -1,7 +1,7 @@
 # Connection Test
 Now that everything is installed, we can test and make sure that everything works together, and the hacking can begin. We will do this by taking advantage of a back door on the metasploitable2 server.
 
-Performing the Following steps will exploit it:
+Performing the following steps will exploit the backdoor vulnerability:
 1. Start the following vms
   - Kali
   - pfSense
